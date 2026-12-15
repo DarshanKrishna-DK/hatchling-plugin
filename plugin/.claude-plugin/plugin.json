@@ -1,8 +1,8 @@
 {
   "name": "hatchling",
   "displayName": "Hatchling",
-  "version": "1.0.0",
-  "description": "Make original 3D brand mascots from a website or a short idea, save them to your account and add the live embed to your project, through the Hatchling MCP server. Needs a Hatchling Lifetime licence.",
+  "version": "1.0.1",
+  "description": "Add an animated 3D brand mascot web component to your website: pick a mascot recipe that fits your brand, save it to your Hatchling account and wire its states to your UI, through the Hatchling MCP server. Needs a Hatchling Lifetime licence.",
   "author": {
     "name": "Hatchling",
     "url": "https://get-hatchling.com"
@@ -10,7 +10,18 @@
   "homepage": "https://get-hatchling.com",
   "repository": "https://github.com/DarshanKrishna-DK/hatchling-plugin",
   "license": "MIT",
-  "keywords": ["mascot", "brand-mascot", "ai-mascot", "3d", "animated-mascot", "web-component", "react", "vue", "embed", "mcp"],
+  "keywords": [
+    "mascot",
+    "brand-mascot",
+    "web-component",
+    "3d",
+    "animated-mascot",
+    "react",
+    "vue",
+    "embed",
+    "ui-states",
+    "mcp"
+  ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://get-hatchling.com/docs#mcp",
   "supportUrl": "https://github.com/DarshanKrishna-DK/hatchling-plugin/issues",

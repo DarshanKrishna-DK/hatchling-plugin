@@ -2,7 +2,7 @@
 
 <p align="center">
   <img alt="10 mascot shapes" src="https://img.shields.io/badge/mascot_shapes-10-ff5a3c?style=for-the-badge&labelColor=161615">
-  <img alt="13 moves" src="https://img.shields.io/badge/moves-13-ff5a3c?style=for-the-badge&labelColor=161615">
+  <img alt="29 moves" src="https://img.shields.io/badge/moves-29-ff5a3c?style=for-the-badge&labelColor=161615">
   <img alt="Embed code for 20 frameworks and site builders" src="https://img.shields.io/badge/embed-20_frameworks-2f6bff?style=for-the-badge&labelColor=161615">
   <img alt="Remote MCP server" src="https://img.shields.io/badge/MCP-remote_server-1f8a4c?style=for-the-badge&labelColor=161615">
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude_Code-plugin-d97757?style=for-the-badge&labelColor=161615">
@@ -34,7 +34,7 @@
   <tr>
     <td width="33%" valign="top">🥚 <b>From your brand</b><br>Paste a website and Hatchling reads its name, colours and tone, then designs mascots that fit it.</td>
     <td width="33%" valign="top">🫘 <b>Original characters</b><br>Friendly shapes such as a bean, pear, cloud or heart, with clothes and accessories. Never a person, an animal or a copy of an existing character.</td>
-    <td width="33%" valign="top">🎬 <b>13 moves</b><br>Idle, wave, bounce, celebrate, think, loading, success, error, sleep and more, ready to wire to your UI.</td>
+    <td width="33%" valign="top">🎬 <b>29 moves</b><br>Idle, wave, loading, success and error for your UI, plus moods such as laugh, cry, dance and protest.</td>
   </tr>
   <tr>
     <td valign="top">🧩 <b>One-line embed</b><br>A web component plus React and Vue components, and snippets for 20 frameworks and site builders.</td>
