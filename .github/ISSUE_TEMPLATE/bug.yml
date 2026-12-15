@@ -1,0 +1,42 @@
+name: Bug report
+description: Something in the plugin, the skill or the MCP setup does not work.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. Please do not paste API keys, tokens or the contents of `~/.hatchling/config.json`.
+        For account, billing or licence questions, write to support@get-hatchling.com instead.
+  - type: input
+    id: client
+    attributes:
+      label: Client and version
+      description: For example Claude Code 2.1, Cursor 1.8, VS Code 1.106.
+    validations:
+      required: true
+  - type: dropdown
+    id: setup
+    attributes:
+      label: How is Hatchling connected?
+      options:
+        - Claude Code plugin (hosted server)
+        - Remote MCP server added by hand
+        - Local npm server (npx -y get-hatchling mcp)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you asked for, which tool ran, and the exact error text.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce

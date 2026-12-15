@@ -1,0 +1,135 @@
+<p align="center"><img src="media/readme/header.svg" width="100%" alt="Hatchling: a mascot that hatches from your brand. An egg wobbles, cracks and a new shape character peeks out each time."></p>
+
+<p align="center">
+  <img alt="10 mascot shapes" src="https://img.shields.io/badge/mascot_shapes-10-ff5a3c?style=for-the-badge&labelColor=161615">
+  <img alt="13 moves" src="https://img.shields.io/badge/moves-13-ff5a3c?style=for-the-badge&labelColor=161615">
+  <img alt="Embed code for 20 frameworks and site builders" src="https://img.shields.io/badge/embed-20_frameworks-2f6bff?style=for-the-badge&labelColor=161615">
+  <img alt="Remote MCP server" src="https://img.shields.io/badge/MCP-remote_server-1f8a4c?style=for-the-badge&labelColor=161615">
+  <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude_Code-plugin-d97757?style=for-the-badge&labelColor=161615">
+  <a href="LICENSE"><img alt="Plugin files are MIT licensed" src="https://img.shields.io/badge/plugin_files-MIT-8f8b84?style=for-the-badge&labelColor=161615"></a>
+</p>
+
+<p align="center">
+  <a href="https://get-hatchling.com"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://get-hatchling.com/create"><b>Create</b></a> &nbsp;·&nbsp;
+  <a href="https://get-hatchling.com/pricing"><b>Pricing</b></a> &nbsp;·&nbsp;
+  <a href="#install"><b>Install</b></a> &nbsp;·&nbsp;
+  <a href="https://get-hatchling.com/docs#mcp"><b>MCP docs</b></a>
+</p>
+
+**Hatchling** is an AI 3D mascot maker for brands and websites. Describe a character, or paste your website and Hatchling reads its name, colours and tone, then designs mascot concepts that fit your brand. This plugin connects your AI agent to it, so you can ask for "three mascots for mysite.com" and get one saved to your account and added to your app with the live embed code.
+
+> [!IMPORTANT]
+> **Every tool needs a Hatchling Lifetime licence.** The plugin installs without one, but every tool answers that you are not signed in, or that Lifetime is required, until you sign in with a Lifetime account. Lifetime is one payment: $3 for the first 50 licences, then $9. AI generation also spends credits: Lifetime adds 50, and credit packs start at $3. The Free plan exists for trying Hatchling on the website, but it does not include the MCP server. [get-hatchling.com/pricing](https://get-hatchling.com/pricing)
+
+<p align="center"><img src="media/readme/demo.gif" width="720" alt="The Hatchling website reads brightbean.coffee, shows five mascot concepts, and the chosen one hatches from an egg and opens in the Studio"></p>
+
+<p align="center"><sub>The demo is a cut from Hatchling's own <a href="https://get-hatchling.com/docs">How Hatchling works</a> video, recorded on the website. Through the plugin, the same steps run from your agent.</sub></p>
+
+<img src="media/readme/divider.svg" width="100%" alt="">
+
+## ✨ What you get
+
+<table>
+  <tr>
+    <td width="33%" valign="top">🥚 <b>From your brand</b><br>Paste a website and Hatchling reads its name, colours and tone, then designs mascots that fit it.</td>
+    <td width="33%" valign="top">🫘 <b>Original characters</b><br>Friendly shapes such as a bean, pear, cloud or heart, with clothes and accessories. Never a person, an animal or a copy of an existing character.</td>
+    <td width="33%" valign="top">🎬 <b>13 moves</b><br>Idle, wave, bounce, celebrate, think, loading, success, error, sleep and more, ready to wire to your UI.</td>
+  </tr>
+  <tr>
+    <td valign="top">🧩 <b>One-line embed</b><br>A web component plus React and Vue components, and snippets for 20 frameworks and site builders.</td>
+    <td valign="top">💳 <b>Cost first</b><br>Every tool that spends credits has a dry run, and <code>estimate_cost</code> shows the price without spending anything.</td>
+    <td valign="top">🎨 <b>Yours to edit</b><br>Each saved mascot opens in the Hatchling Studio, where you can change its shape, finish, accessories and moves.</td>
+  </tr>
+</table>
+
+<img src="media/readme/flow.svg" width="100%" alt="You ask, your agent calls the Hatchling MCP server, the mascot is saved to your account, and the embed code lands in your project">
+
+<img src="media/readme/divider.svg" width="100%" alt="">
+
+<a id="install"></a>
+
+## 🚀 Install
+
+**Claude Code (plugin: MCP server and skill)**
+
+```text
+/plugin marketplace add DarshanKrishna-DK/hatchling-plugin
+/plugin install hatchling@hatchling
+```
+
+Then run `/mcp`, select `hatchling` and sign in from the browser.
+
+**Claude apps:** open Settings, then Connectors, then Add custom connector, and paste `https://get-hatchling.com/api/mcp`.
+
+**Any other MCP client** (Cursor, VS Code, Windsurf): add the Streamable HTTP endpoint `https://get-hatchling.com/api/mcp`. Sign-in is OAuth in the browser, with no API key to paste. Setup for each client is in [docs/clients.md](docs/clients.md).
+
+**Clients without remote MCP, servers and CI** (Codex, older clients): run the local server from the `get-hatchling` npm package. It needs Node 20 or later.
+
+```bash
+npx get-hatchling login
+```
+
+```json
+{
+  "mcpServers": {
+    "hatchling": {
+      "command": "npx",
+      "args": ["-y", "get-hatchling", "mcp"]
+    }
+  }
+}
+```
+
+`login` opens your browser, you press Allow, and a key is saved in `~/.hatchling/config.json`. Where there is no browser, set `HATCHLING_API_KEY` with a key from the [API keys page](https://get-hatchling.com/dashboard/api-keys) instead. [Details](docs/clients.md#local-server-and-ci).
+
+**Terminal, without an agent**
+
+```bash
+npx get-hatchling login
+npx get-hatchling create --url yoursite.com --pick 1
+npx get-hatchling embed YOUR_MASCOT_ID --framework vue
+```
+
+## 💬 Try asking
+
+- "Scan mysite.com and suggest three Hatchling mascots for it."
+- "Save the second mascot as Pip and give me the React embed code."
+- "How many credits would it cost to make five mascots from a description?"
+- "Make one Hatchling mascot from the idea 'a calm mint cloud wearing headphones' and show me the cost first."
+- "Add the saved mascot to the signup form: loading while it submits, then success or error."
+
+<details>
+<summary><b>🧰 The 5 MCP tools</b></summary>
+
+| Tool | Access | What it does | Credits |
+|---|---|---|---|
+| `analyze_site` | Read | Reads a website and returns its brand: name, colours, tone, keywords and audience. | 2 |
+| `suggest_mascots` | Read | Designs 1 to 5 mascots (3 by default) from a website, a description or a scan, each with a title, a pitch and a recipe. | 2 per mascot, plus 2 when it scans a url |
+| `save_mascot` | **Write** | Saves a recipe to your account. Returns its id, a Studio link and the embed code. | 0 |
+| `get_embed_snippet` | Read | Returns the embed code for a saved mascot, for any of 20 frameworks and site builders. | 0 |
+| `estimate_cost` | Read | Shows what an action would cost, and the key's spend cap, without spending anything. | 0 |
+
+`analyze_site` and `suggest_mascots` take `dry_run: true` to show the cost first. Failed calls are not charged.
+
+</details>
+
+<img src="media/readme/divider.svg" width="100%" alt="">
+
+## 🔒 What runs and what is sent
+
+- The plugin has no executable code, hooks or scripts: two manifests, an `.mcp.json` entry and one skill file.
+- Your agent talks to `https://get-hatchling.com/api/mcp` over HTTPS. Your MCP client stores the sign-in token, not this plugin.
+- If you use the local server instead, `npx -y get-hatchling mcp` runs the `get-hatchling` npm package on your computer, and it calls `https://get-hatchling.com/api` with the key saved by `npx get-hatchling login` (or `HATCHLING_API_KEY`).
+- Tool calls send what you ask for: a website address, a description, a mascot recipe and name, a mascot id, a framework and a state. Hatchling reads the public website you name.
+- `save_mascot` is the only tool that stores something in your account. `analyze_site` and `suggest_mascots` spend credits unless you pass `dry_run`.
+
+[Privacy](https://get-hatchling.com/privacy) · [Terms](https://get-hatchling.com/terms)
+
+## 🛟 Support
+
+[Open an issue](https://github.com/DarshanKrishna-DK/hatchling-plugin/issues) for problems with the plugin or setup, or write to support@get-hatchling.com for your account, licence and credits.
+
+## 📄 License
+
+The files in this repository are [MIT licensed](LICENSE). The Hatchling service and the mascots you make with it are not part of this repository and are covered by the [Hatchling terms](https://get-hatchling.com/terms).

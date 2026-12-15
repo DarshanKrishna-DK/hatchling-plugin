@@ -1,0 +1,15 @@
+{
+  "name": "hatchling",
+  "description": "The Hatchling plugin for Claude Code: 3D brand mascots made and embedded by your agent.",
+  "owner": {
+    "name": "Hatchling",
+    "url": "https://get-hatchling.com"
+  },
+  "plugins": [
+    {
+      "name": "hatchling",
+      "source": "./",
+      "description": "Make original 3D brand mascots, save them and add the live embed to your project, through the Hatchling MCP server. Needs a Hatchling Lifetime licence."
+    }
+  ]
+}

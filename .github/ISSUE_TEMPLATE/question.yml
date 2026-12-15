@@ -1,0 +1,20 @@
+name: Question
+description: Ask how to set up or use the Hatchling plugin.
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Account, licence, credits and billing questions are answered fastest at support@get-hatchling.com.
+        The docs are at https://get-hatchling.com/docs#mcp.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: Client
+      description: For example Claude Code, Cursor or VS Code.

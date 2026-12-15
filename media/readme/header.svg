@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Hatchling: a mascot that hatches from your brand">
+<title>Hatchling: a mascot that hatches from your brand</title>
+<style>
+.wob{transform-origin:0 72px;animation:wob 6s infinite}
+@keyframes wob{0%,6%{transform:none;animation-timing-function:ease-in-out}9%{transform:rotate(-5deg);animation-timing-function:ease-in-out}12%{transform:rotate(5deg);animation-timing-function:ease-in-out}15%{transform:rotate(-3.5deg);animation-timing-function:ease-in-out}18%{transform:rotate(2deg);animation-timing-function:ease-in-out}21%,100%{transform:none}}
+.crack{stroke-dasharray:1;stroke-dashoffset:0;animation:crack 6s infinite}
+@keyframes crack{0%,15%{stroke-dashoffset:1;animation-timing-function:cubic-bezier(.65,0,.35,1)}24%,88%{stroke-dashoffset:0;animation-timing-function:cubic-bezier(.65,0,.35,1)}96%,100%{stroke-dashoffset:1}}
+.cap{transform-origin:0 -10px;transform:translate(80px,-44px) rotate(28deg);animation:cap 6s infinite}
+@keyframes cap{0%,25%{transform:none;animation-timing-function:cubic-bezier(.2,.8,.3,1)}29%{transform:translate(40px,-90px) rotate(12deg);animation-timing-function:cubic-bezier(.34,1.56,.64,1)}35%,82%{transform:translate(80px,-44px) rotate(28deg);animation-timing-function:cubic-bezier(.5,0,.75,0)}89%{transform:translate(0,2px) rotate(0);animation-timing-function:ease-out}92%,100%{transform:none}}
+.rise{transform-origin:0 -6px;animation:rise 6s infinite}
+@keyframes rise{0%,27%{transform:translateY(64px);animation-timing-function:cubic-bezier(.2,.9,.3,1.2)}33%{transform:translateY(-6px) scale(.96,1.05);animation-timing-function:ease-in-out}37%{transform:translateY(2px) scale(1.05,.95);animation-timing-function:ease-in-out}41%{transform:none;animation-timing-function:ease-in-out}58%{transform:translateY(-4px);animation-timing-function:ease-in-out}74%{transform:none;animation-timing-function:cubic-bezier(.5,0,.75,0)}84%,100%{transform:translateY(64px)}}
+.eyes{transform-box:fill-box;transform-origin:center;animation:blink 6s infinite}
+@keyframes blink{0%,52%,56%,100%{transform:none}54%{transform:scaleY(.12)}}
+.f{opacity:0;animation:fa 6s cubic-bezier(.2,.8,.3,1) infinite}
+.f2{animation-name:fb}.f3{animation-name:fc}
+@keyframes fa{0%,26%{opacity:0;transform:none}28%{opacity:1;transform:none}44%,100%{opacity:0;transform:translate(-38px,-30px) rotate(-140deg)}}
+@keyframes fb{0%,26%{opacity:0;transform:none}28%{opacity:1;transform:none}44%,100%{opacity:0;transform:translate(42px,-22px) rotate(160deg)}}
+@keyframes fc{0%,27%{opacity:0;transform:none}29%{opacity:1;transform:none}45%,100%{opacity:0;transform:translate(-8px,-48px) rotate(120deg)}}
+.sp{opacity:0;transform-box:fill-box;transform-origin:center;animation:tw 6s infinite}
+@keyframes tw{0%,34%{opacity:0;transform:scale(.2);animation-timing-function:cubic-bezier(.34,1.56,.64,1)}40%{opacity:1;transform:scale(1);animation-timing-function:ease-in}50%,100%{opacity:0;transform:scale(.2) rotate(45deg)}}
+.chip{transform-box:fill-box;transform-origin:center;animation:chip 6s infinite}
+@keyframes chip{0%,36%{opacity:0;transform:scale(.6);animation-timing-function:cubic-bezier(.34,1.56,.64,1)}42%,76%{opacity:1;transform:none;animation-timing-function:ease-in}82%,100%{opacity:0;transform:scale(.9)}}
+.v1{animation:v1 18s step-end infinite}.v2{opacity:0;animation:v2 18s step-end infinite}.v3{opacity:0;animation:v3 18s step-end infinite}
+@keyframes v1{0%{opacity:1}33.333%{opacity:0}}
+@keyframes v2{0%{opacity:0}33.333%{opacity:1}66.666%{opacity:0}}
+@keyframes v3{0%{opacity:0}66.666%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="ga" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd9cf"/><stop offset="1" stop-color="#ffd9cf" stop-opacity="0"/></radialGradient>
+<radialGradient id="gb" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#dbe5ff"/><stop offset="1" stop-color="#dbe5ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="shell" x1="0" y1="-80" x2="30" y2="74" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FF6B4F"/><stop offset="1" stop-color="#F0472A"/></linearGradient>
+<linearGradient id="b1" x1="0" y1="-40" x2="0" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFF8EF"/><stop offset="1" stop-color="#F3E4D2"/></linearGradient>
+<linearGradient id="b2" x1="0" y1="-40" x2="0" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#EEF3FF"/><stop offset="1" stop-color="#C9D8FF"/></linearGradient>
+<linearGradient id="b3" x1="0" y1="-40" x2="0" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFEFEA"/><stop offset="1" stop-color="#FFC9BB"/></linearGradient>
+<linearGradient id="ml" x1="20" y1="30" x2="44" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FF6B4F"/><stop offset="1" stop-color="#F0472A"/></linearGradient>
+<linearGradient id="mb" x1="24" y1="16" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFF8EF"/><stop offset="1" stop-color="#F3E4D2"/></linearGradient>
+<path id="egg" d="M0-78C34-78 58-30 58 10C58 46 32 72 0 72C-32 72-58 46-58 10C-58-30-34-78 0-78Z"/>
+<clipPath id="lo"><path d="M-70-6L-64-6-48-20-32-6-16-20 0-6 16-20 32-6 48-20 64-6 70-6 70 90-70 90Z"/></clipPath>
+<clipPath id="up"><path d="M-70-4L-64-4-48-18-32-4-16-18 0-4 16-18 32-4 48-18 64-4 70-4 70-100-70-100Z"/></clipPath>
+<clipPath id="in"><use href="#egg"/></clipPath>
+<g id="eyes"><g class="eyes"><rect x="-15" y="-14" width="8" height="16" rx="4" fill="#111110"/><rect x="7" y="-14" width="8" height="16" rx="4" fill="#111110"/></g><ellipse cx="-22" cy="8" rx="6" ry="3.5" fill="#FF7A5E" fill-opacity=".35"/><ellipse cx="22" cy="8" rx="6" ry="3.5" fill="#FF7A5E" fill-opacity=".35"/></g>
+</defs>
+<rect width="1200" height="340" rx="22" fill="#f0eeea"/>
+<circle cx="900" cy="120" r="230" fill="url(#ga)"/>
+<circle cx="1110" cy="300" r="170" fill="url(#gb)"/>
+<circle cx="70" cy="330" r="150" fill="url(#gb)" opacity=".7"/>
+<g transform="translate(58 38) scale(.92)"><ellipse cx="32" cy="31" rx="14.5" ry="13.5" fill="url(#mb)"/><rect x="25.6" y="24.5" width="3.6" height="7.6" rx="1.8" fill="#111110"/><rect x="34.8" y="24.5" width="3.6" height="7.6" rx="1.8" fill="#111110"/><path d="M12 36L17 31 22 36 27 31 32 36 37 31 42 36 47 31 52 36A20 22 0 1 1 12 36Z" fill="url(#ml)"/><path d="M18 44Q20 51 26 55" stroke="#fff" stroke-opacity=".35" stroke-width="2.4" stroke-linecap="round" fill="none"/><path transform="rotate(-22 40 14)" d="M27 17L31 13.5 35 17 39 13.5 43 17 47 13.5 51 17A12 9.5 0 0 0 27 17Z" fill="url(#ml)"/></g>
+<text x="120" y="80" font-family="'Instrument Serif',Georgia,'Times New Roman',serif" font-size="34" fill="#111110">Hatchling</text>
+<text x="60" y="160" font-family="'Instrument Serif',Georgia,'Times New Roman',serif" font-size="60" letter-spacing="-1" fill="#111110">A mascot that <tspan font-style="italic" fill="#ff5a3c">hatches</tspan></text>
+<text x="60" y="222" font-family="'Instrument Serif',Georgia,'Times New Roman',serif" font-size="60" letter-spacing="-1" fill="#111110">from your brand.</text>
+<text x="62" y="266" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#2b2a28">AI 3D mascots · 10 shapes · 13 moves · embeds for 20 frameworks</text>
+<text x="62" y="300" font-family="'JetBrains Mono',Consolas,Menlo,monospace" font-size="15" fill="#66635d">made and embedded by your AI agent through the Hatchling MCP server</text>
+<g transform="translate(950 178)">
+<ellipse cx="0" cy="78" rx="54" ry="8" fill="#111110" fill-opacity=".1"/>
+<g class="sp"><path transform="translate(-86 -58)" d="M0-9C1-2 2-1 9 0 2 1 1 2 0 9-1 2-2 1-9 0-2-1-1-2 0-9Z" fill="#ff5a3c"/></g>
+<g class="sp" style="animation-delay:.25s"><path transform="translate(84 -82) scale(.7)" d="M0-9C1-2 2-1 9 0 2 1 1 2 0 9-1 2-2 1-9 0-2-1-1-2 0-9Z" fill="#2f6bff"/></g>
+<g class="sp" style="animation-delay:.12s"><path transform="translate(96 10) scale(.55)" d="M0-9C1-2 2-1 9 0 2 1 1 2 0 9-1 2-2 1-9 0-2-1-1-2 0-9Z" fill="#ff5a3c"/></g>
+<g class="wob">
+<g class="rise"><g transform="translate(0 -46)">
+<g class="v1"><path d="M0-40C26-40 44-22 44 2 44 26 26 40 0 40-26 40-44 26-44 2-44-22-26-40 0-40Z" fill="url(#b1)"/><use href="#eyes"/></g>
+<g class="v2"><path transform="scale(.88)" d="M-34 36C-50 36-56 14-42 6-48-14-26-30-11-20-5-40 25-40 29-17 45-24 58-6 47 8 58 16 52 36 36 36Z" fill="url(#b2)"/><use href="#eyes"/></g>
+<g class="v3"><path d="M0 40C-28 22-46 6-45-14-44-32-22-40-8-29-4-26-2-23 0-19 2-23 4-26 8-29 22-40 44-32 45-14 46 6 28 22 0 40Z" fill="url(#b3)"/><use href="#eyes"/></g>
+</g></g>
+<g clip-path="url(#lo)"><use href="#egg" fill="url(#shell)"/><path d="M-44 22Q-40 46-20 60" stroke="#fff" stroke-opacity=".35" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+<path class="crack" pathLength="1" clip-path="url(#in)" d="M-64-6L-48-20-32-6-16-20 0-6 16-20 32-6 48-20 64-6" fill="none" stroke="#FFE6DF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g class="cap"><g clip-path="url(#up)"><use href="#egg" fill="url(#shell)"/><path d="M-30-38Q-24-58-8-68" stroke="#fff" stroke-opacity=".3" stroke-width="4" stroke-linecap="round" fill="none"/></g></g>
+<g transform="translate(-40 -12)"><path class="f" d="M0 0L8-4 5 5Z" fill="#F0472A"/></g>
+<g transform="translate(38 -14)"><path class="f f2" d="M0 0L7-5 6 4Z" fill="#FF6B4F"/></g>
+<g transform="translate(6 -18)"><path class="f f3" d="M0 0L6-6 8 2Z" fill="#F0472A"/></g>
+</g>
+</g>
+<g font-family="'JetBrains Mono',Consolas,Menlo,monospace" font-size="14" fill="#fff">
+<g class="v1"><g class="chip"><rect x="882" y="285" width="136" height="30" rx="15" fill="#111110"/><circle cx="901" cy="300" r="5" fill="#ff5a3c"/><text x="913" y="305">hatched: bean</text></g></g>
+<g class="v2"><g class="chip"><rect x="877" y="285" width="146" height="30" rx="15" fill="#111110"/><circle cx="896" cy="300" r="5" fill="#2f6bff"/><text x="908" y="305">hatched: cloud</text></g></g>
+<g class="v3"><g class="chip"><rect x="877" y="285" width="146" height="30" rx="15" fill="#111110"/><circle cx="896" cy="300" r="5" fill="#ff5a3c"/><text x="908" y="305">hatched: heart</text></g></g>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="338.5" rx="21.5" fill="none" stroke="#dcd8d0" stroke-width="1.5"/>
+</svg>

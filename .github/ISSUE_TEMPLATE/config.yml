@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account, licence and billing support
+    url: mailto:support@get-hatchling.com
+    about: Write to support@get-hatchling.com for anything about your account, Lifetime licence or credits.
+  - name: Hatchling docs
+    url: https://get-hatchling.com/docs#mcp
+    about: Setup for every MCP client, the tools and the embed.

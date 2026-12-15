@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.get-hatchling/hatchling",
+  "title": "Hatchling",
+  "description": "Make and embed 3D brand mascots from your coding agent. Needs a Hatchling Lifetime licence.",
+  "version": "0.4.1",
+  "websiteUrl": "https://get-hatchling.com/docs#mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://get-hatchling.com/api/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "get-hatchling",
+      "version": "0.4.1",
+      "runtimeHint": "npx",
+      "runtimeArguments": [{ "type": "positional", "value": "-y" }],
+      "packageArguments": [{ "type": "positional", "value": "mcp" }],
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "HATCHLING_API_KEY",
+          "description": "Optional. A Lifetime API key, for servers and CI. On your own computer run npx get-hatchling login instead.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
