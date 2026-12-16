@@ -41,7 +41,7 @@ Never ask the user to paste a key or password into the chat.
 | List the Slack and Discord channels on the Team chat page | `list_chat_channels` (no inputs) | 0 |
 | Post a short message from the mascot to those channels | `announce` (`event`, `text?`, `channel?`) | 0 |
 
-`suggest_mascots` returns recipes (JSON), not pictures: a language model picks the recipe values from the brand, and the component draws them. Failed calls are not charged. The tools only reach the user's own mascots; another account's id answers `not_found`.
+`suggest_mascots` returns recipes (JSON), not pictures: a text model (Google Gemini, with Anthropic Claude as backup) picks the recipe values from the brand, and Hatchling's own three.js code draws them. No AI model makes an image, video, audio or 3D file. Failed calls are not charged. The tools only reach the user's own mascots; another account's id answers `not_found`.
 
 ## Workflow
 

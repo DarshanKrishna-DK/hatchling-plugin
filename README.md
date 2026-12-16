@@ -159,6 +159,7 @@ The full workflow file, the inputs and what happens on forks are in [action/READ
 - Your agent talks to `https://get-hatchling.com/api/mcp` over HTTPS. Your MCP client stores the sign-in token, not this plugin.
 - If you use the local server instead, `npx -y get-hatchling mcp` runs the `get-hatchling` npm package on your computer, and it calls `https://get-hatchling.com/api` with the key saved by `npx get-hatchling login` (or `HATCHLING_API_KEY`).
 - Tool calls send what you ask for: a website address, a description, a mascot recipe and name, a mascot id, a framework and a state. Hatchling reads the public website you name.
+- **Another AI model writes part of two answers.** `analyze_site` and `suggest_mascots` send the page text, or the description you give, to Google's Gemini models (the Gemini API, run by Google), which write the brand profile and pick the recipe values. If Gemini is unavailable, Anthropic's Claude API (run by Anthropic) does the same work as a backup. Every other tool runs only Hatchling's own code. No AI model draws the mascot: Hatchling's own three.js code draws the recipe in the browser.
 - `save_mascot` and `update_mascot` are the only tools that store something in your account. `announce` posts to the Slack and Discord channels you connected. `analyze_site` and `suggest_mascots` spend credits unless you pass `dry_run`.
 
 [Privacy](https://get-hatchling.com/privacy) · [Terms](https://get-hatchling.com/terms)
