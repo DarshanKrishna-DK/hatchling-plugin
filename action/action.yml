@@ -1,0 +1,67 @@
+name: Hatchling pull request reaction
+description: Your Hatchling mascot comments on a pull request and reacts to the checks, in one comment that is kept up to date.
+author: Hatchling
+branding:
+  icon: smile
+  color: orange
+
+inputs:
+  mascot-id:
+    description: The id of a saved Hatchling mascot. Copy it from its Pull requests page in the Hatchling dashboard.
+    required: true
+  mood:
+    description: >-
+      auto (default), working, passed, failed, review or merged. With auto the mood comes from
+      the status input when it is set, otherwise from the event that started the workflow.
+    required: false
+    default: auto
+  status:
+    description: >-
+      A result to react to: success, failure, cancelled or skipped. In a test job pass
+      job.status; after other jobs pass needs.<job>.result.
+    required: false
+    default: ""
+  message:
+    description: One line of plain text shown under the mascot in place of the default line.
+    required: false
+    default: ""
+  size:
+    description: Width of the mascot in pixels, 64 to 512.
+    required: false
+    default: "140"
+  pr-number:
+    description: The pull request to comment on. Only needed when the event does not name one.
+    required: false
+    default: ""
+  github-token:
+    description: A token that may write pull request comments. The workflow token is used by default.
+    required: false
+    default: ${{ github.token }}
+  site:
+    description: The Hatchling site that serves the mascot image.
+    required: false
+    default: https://get-hatchling.com
+
+outputs:
+  mood:
+    description: The mood that was shown, or empty when there was nothing to react to.
+    value: ${{ steps.react.outputs.mood }}
+  comment-id:
+    description: The id of the comment that was created or updated, or empty.
+    value: ${{ steps.react.outputs.comment-id }}
+
+runs:
+  using: composite
+  steps:
+    - id: react
+      shell: bash
+      run: node "$GITHUB_ACTION_PATH/react.cjs"
+      env:
+        HATCHLING_MASCOT_ID: ${{ inputs.mascot-id }}
+        HATCHLING_MOOD: ${{ inputs.mood }}
+        HATCHLING_STATUS: ${{ inputs.status }}
+        HATCHLING_MESSAGE: ${{ inputs.message }}
+        HATCHLING_SIZE: ${{ inputs.size }}
+        HATCHLING_PR_NUMBER: ${{ inputs.pr-number }}
+        HATCHLING_TOKEN: ${{ inputs.github-token }}
+        HATCHLING_SITE: ${{ inputs.site }}

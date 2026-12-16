@@ -116,9 +116,24 @@ npx get-hatchling embed YOUR_MASCOT_ID --framework vue
 
 <img src="media/readme/divider.svg" width="100%" alt="">
 
+## 🐙 Pull request reactions
+
+The [`action/`](action) folder holds a GitHub Action: your mascot comments on each pull request and reacts to the checks (working, passed, failed, in review, merged), in one comment that it keeps up to date.
+
+```yaml
+      - uses: DarshanKrishna-DK/hatchling-plugin/action@main
+        with:
+          mascot-id: 00000000-0000-0000-0000-000000000000
+```
+
+The full workflow file, the inputs and what happens on forks are in [action/README.md](action/README.md). The Pull requests tab of a mascot in the Hatchling dashboard writes the file for you.
+
+<img src="media/readme/divider.svg" width="100%" alt="">
+
 ## 🔒 What runs and what is sent
 
-- The plugin has no executable code, hooks or scripts: two manifests, an `.mcp.json` entry and one skill file.
+- The plugin (the `plugin/` folder) has no executable code, hooks or scripts: two manifests, an `.mcp.json` entry and one skill file.
+- The GitHub Action (the `action/` folder) is separate from the plugin and runs only in workflows that use it: one Node script with no dependencies that writes a pull request comment through the GitHub API. It sends nothing to Hatchling; the mascot is an image GitHub loads from `https://get-hatchling.com/reaction/`.
 - Your agent talks to `https://get-hatchling.com/api/mcp` over HTTPS. Your MCP client stores the sign-in token, not this plugin.
 - If you use the local server instead, `npx -y get-hatchling mcp` runs the `get-hatchling` npm package on your computer, and it calls `https://get-hatchling.com/api` with the key saved by `npx get-hatchling login` (or `HATCHLING_API_KEY`).
 - Tool calls send what you ask for: a website address, a description, a mascot recipe and name, a mascot id, a framework and a state. Hatchling reads the public website you name.
