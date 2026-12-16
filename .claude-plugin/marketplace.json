@@ -9,7 +9,7 @@
     {
       "name": "hatchling",
       "source": "./plugin",
-      "description": "Add an animated 3D brand mascot web component to your website and wire its states to your UI, through the Hatchling MCP server. Needs a Hatchling Lifetime licence."
+      "description": "Add an animated 3D brand mascot web component to your website and wire its states to your UI, through the Hatchling MCP server. Brand scans and recipe suggestions are written by Google's Gemini models (Anthropic's Claude as backup); Hatchling's own code draws the mascot. Needs a Hatchling Lifetime licence."
     }
   ]
 }
