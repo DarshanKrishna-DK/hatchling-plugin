@@ -1,8 +1,8 @@
 {
   "name": "hatchling",
   "displayName": "Hatchling",
-  "version": "1.0.1",
-  "description": "Add an animated 3D brand mascot web component to your website: pick a mascot recipe that fits your brand, save it to your Hatchling account and wire its states to your UI, through the Hatchling MCP server. Needs a Hatchling Lifetime licence.",
+  "version": "1.1.0",
+  "description": "Add an animated 3D brand mascot web component to your website: pick a mascot recipe that fits your brand, save it to your Hatchling account, dress it (clothes, shoes, hair, accessories) and wire its states to your UI, through the Hatchling MCP server. Every tool needs a Hatchling Lifetime licence.",
   "author": {
     "name": "Hatchling",
     "url": "https://get-hatchling.com"

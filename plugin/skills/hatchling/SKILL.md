@@ -1,6 +1,6 @@
 ---
 name: hatchling
-description: Add an animated brand mascot web component to a website with Hatchling. Use when the user asks for a mascot, a brand character, a friendly helper on a page, or an animated character that reacts to loading, success or error states. Covers the Hatchling MCP tools (analyze_site, suggest_mascots, save_mascot, get_embed_snippet, estimate_cost, list_mascots, get_mascot, update_mascot, get_readme_image, list_chat_channels, announce), sign-in, credits, editing saved mascots (clothes, tattoos, hair, beards, fur, colours) and wiring the hatchling-mascot component into common frameworks.
+description: Add an animated brand mascot web component to a website with Hatchling. Use when the user asks for a mascot, a brand character, a friendly helper on a page, or an animated character that reacts to loading, success or error states. Covers the Hatchling MCP tools (analyze_site, suggest_mascots, save_mascot, get_embed_snippet, estimate_cost, list_mascots, get_mascot, update_mascot, get_readme_image, list_chat_channels, announce), sign-in, credits, editing saved mascots (clothes, shorts, shoes, tattoos, hair, beards, fur, colours, accessories) and wiring the hatchling-mascot component into common frameworks.
 ---
 
 # Hatchling
@@ -36,7 +36,7 @@ Never ask the user to paste a key or password into the chat.
 | See the cost of an action and the credit balance | `estimate_cost` (`action`, `url?`, `prompt?`, `n?`) | 0 |
 | List the user's saved mascots (id, name, shape, colour, outfit, hairstyle, tattoos, accessories) | `list_mascots` (no inputs) | 0 |
 | Read one saved mascot's full recipe | `get_mascot` (`mascot_id`) | 0 |
-| Change a saved mascot: clothes, tattoos, hair, beard, fur, colours, accessories, shape or name | `update_mascot` (`mascot_id`, `changes?` or `recipe?`, `name?`) | 0 |
+| Change a saved mascot: clothes, shorts, shoes, tattoos, hair, beard, fur, colours, accessories, shape or name | `update_mascot` (`mascot_id`, `changes?` or `recipe?`, `name?`) | 0 |
 | Get README image links and Markdown for a saved mascot | `get_readme_image` (`mascot_id`, `move?`, `github?`, `size?` 64 to 512) | 0 |
 | List the Slack and Discord channels on the Team chat page | `list_chat_channels` (no inputs) | 0 |
 | Post a short message from the mascot to those channels | `announce` (`event`, `text?`, `channel?`) | 0 |
@@ -56,14 +56,16 @@ Never ask the user to paste a key or password into the chat.
 ## Changing a saved mascot
 
 1. Find the mascot with `list_mascots`, or use the id the user gave. Call `get_mascot` to read its recipe before you change it, so you can describe the change and undo it if asked.
-2. Call `update_mascot` with `changes`: only the part of the recipe that changes. Objects are merged into the saved recipe, lists (such as `tattoos` and `accessories`) replace the saved list, and `null` removes `outfit`, `tattoos`, `hair`, `facialHair`, `fur` or `brand`. Send a whole `recipe` only to replace everything. `update_mascot` replaces the saved values, so confirm with the user before a big change.
+2. Call `update_mascot` with `changes`: only the part of the recipe that changes. Objects are merged into the saved recipe, lists (such as `tattoos` and `accessories`) replace the saved list, and `null` removes `outfit`, `bottoms`, `footwear`, `tattoos`, `hair`, `facialHair`, `fur` or `brand`. Send a whole `recipe` only to replace everything. `update_mascot` replaces the saved values, so confirm with the user before a big change.
 3. Clothes: `outfit` is `{ kind, color, accentColor?, print? }`. Kinds: `tee`, `hoodie`, `sweater`, `jacket`, `overalls`, `dress`, `vest`, `raincoat`, `apron`, `blazer`, `bomber`, `denim-jacket`, `puffer-vest`, `turtleneck`, `cardigan`, `polo`, `kimono`, `trench-coat`, `jersey`. Prints: `none`, `stripes`, `dots`, `heart`, `star`, `plaid`, `checks`, `camo`, `floral`.
+   - Shorts: `bottoms` is `{ kind: "shorts", color, accentColor?, print? }`, with or without an outfit. Prints: `none`, `stripes`, `dots`, `plaid`, `checks`, `camo`, `floral`. Shorts do not show under a dress, overalls, a raincoat, a kimono or a trench coat.
+   - Shoes: `footwear` is `{ kind, color, accentColor? }`. Kinds: `sneakers`, `boots`, `sandals`, `slippers`. `accentColor` is the trim (soles and laces, boot cuffs, the sandal stripe, slipper fluff). A mascot with `limbs.feet` set to `none` wears no shoes.
 4. Tattoos: `tattoos` is a list of up to 4, one per spot, each `{ design, spot, color, size?, initials? }`. Designs: `heart`, `star`, `bolt`, `flower`, `anchor`, `smile`, `moon`, `sparkle`, `wave`, `crown`, `initials` (needs `initials`, 1 to 3 letters or digits). Spots: `belly`, `chest`, `back`, `left-arm`, `right-arm`, `left-cheek`, `right-cheek`. Sizes: `s`, `m`, `l`.
 5. Hair: `hair` is `{ style, color, highlightColor? }`. Styles: `buzz`, `crew`, `side-part`, `quiff`, `pompadour`, `slick-back`, `undercut`, `pixie`, `curly-top`, `wavy-bob`, `curtain-bangs`, `mohawk`, `long-straight`, `long-curls`, `braids`, `ponytail`, `high-bun`, `man-bun`, `space-buns`, `afro`, `locs`, `curly-mid`. `highlightColor` adds soft streaks and lighter ends.
 6. Facial hair: `facialHair` is `{ style, color? }`. Moustaches: `chevron`, `handlebar`, `pencil`, `walrus`, `horseshoe`. Beards: `stubble`, `short-boxed`, `full-beard`, `goatee`, `van-dyke`, `mutton-chops`, `wizard`. Without `color` it takes the hair colour, or a dark brown.
 7. Fur: `fur` is `{ length, color? }`. Lengths: `short`, `medium`, `long`. `color` tints the tips; without it the fur takes the body colours. Leave `fur` out for the smooth look.
 8. How they combine, so you can describe the result: a beret, beanie or cap tucks tall hair (quiff, pompadour, mohawk, buns, curly top, afro) away and the hair shows below it; a ponytail or man bun drops to the nape. A top hat or crown sits on the hair. A headband or headphones rest in the hair. The fringe always stays above the eyes and glasses. A wizard beard hides a bow tie or necktie. Fur grows only where nothing is worn, never on the face. A tattoo moves to a free spot when a beard covers the cheeks, a wizard beard covers the chest or a ponytail covers the back.
-9. Colours are hex, such as `#FF5A3C`. Accessories allow one per slot.
+9. Colours are hex, such as `#FF5A3C`. `accessories` is a list of `{ kind, color, secondaryColor? }`, one per slot. Head: `beret`, `beanie`, `cap`, `top-hat`, `crown`, `headband`, `flower`, `leaf-sprout`, `antenna`, `headphones`. Face: `glasses-round`, `glasses-square`, `sunglasses`, `monocle`. Neck: `bow-tie`, `necktie`, `scarf`, `bandana`. Back: `cape`, `backpack`.
 10. If the tool answers `invalid_recipe` or `locked_features`, nothing was saved. Fix the value it names and try once more, or tell the user.
 11. A new look clears the saved picture. Tell the user to open the Studio link once: it saves a new picture and draws the frames that the README image and team chat posts use.
 

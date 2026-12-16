@@ -98,6 +98,8 @@ npx get-hatchling embed YOUR_MASCOT_ID --framework vue
 - "How many credits would it cost to make five mascots from a description?"
 - "Make one Hatchling mascot from the idea 'a calm mint cloud wearing headphones' and show me the cost first."
 - "Add the saved mascot to the signup form: loading while it submits, then success or error."
+- "Put my saved mascot Pip in white sneakers, curly hair and a yellow backpack."
+- "Give me the README image of Pip waving, as Markdown."
 
 <details>
 <summary><b>🧰 The 11 MCP tools</b></summary>
@@ -109,12 +111,12 @@ npx get-hatchling embed YOUR_MASCOT_ID --framework vue
 | `save_mascot` | **Write** | Saves a recipe to your account. Returns its id, a Studio link and the embed code. | 0 |
 | `list_mascots` | Read | Lists your saved mascots: id, name, shape, colour, outfit, hairstyle, tattoos and accessories. | 0 |
 | `get_mascot` | Read | Returns one saved mascot's full recipe and its Studio link. | 0 |
-| `update_mascot` | **Write** | Changes a saved mascot: clothes, tattoos, hair, beard, fur, colours, accessories, shape or name. | 0 |
+| `update_mascot` | **Write** | Changes a saved mascot: clothes, shorts, shoes, tattoos, hair (curly styles too), beard, fur, colours, accessories such as the backpack, shape or name. | 0 |
 | `get_embed_snippet` | Read | Returns the embed code for a saved mascot, for any of 20 frameworks and site builders. | 0 |
 | `get_readme_image` | Read | Returns the README image links and Markdown for a saved mascot. | 0 |
 | `list_chat_channels` | Read | Lists the Slack and Discord channels you connected on the Team chat page. | 0 |
 | `announce` | **Write** | Posts a short message from your mascot to those channels. | 0 |
-| `estimate_cost` | Read | Shows what an action would cost, and the key's spend cap, without spending anything. | 0 |
+| `estimate_cost` | Read | Shows what an action would cost without spending anything, with your credit balance (or, on the local server, the key's spend cap). | 0 |
 
 `analyze_site` and `suggest_mascots` take `dry_run: true` to show the cost first. Failed calls are not charged.
 
@@ -129,10 +131,10 @@ Hatch your own mascot once, then take it everywhere you work. Each place has its
 | Where | What it does |
 |---|---|
 | [Your website](https://get-hatchling.com/animated-mascot-for-website) | A live 3D mascot added with one line of code. This plugin writes that line for you. |
-| [Hatchling Desktop](https://get-hatchling.com/desktop) | A 3D desktop pet for Windows and macOS. It converts the files you feed it on your own computer, plays lofi and watches films with you. |
+| [Hatchling Desktop](https://get-hatchling.com/desktop) | A 3D desktop pet for Windows and macOS. It converts the files you feed it on your own computer, plays music it makes itself and watches films with you. It asks you to sign in with Google or email and needs Lifetime. |
 | [Team chat](https://get-hatchling.com/team-chat) | It posts deploys, sales, sign-ups and failed builds in Slack and Discord. The `announce` tool sends a post. |
 | [GitHub README](https://get-hatchling.com/docs#readme) | An animated picture in one line of Markdown. The `get_readme_image` tool returns it. |
-| [Browser extension](https://get-hatchling.com/docs#browser-extension) | It walks along the video progress bar on YouTube and other sites. |
+| [Browser extension](https://get-hatchling.com/docs#browser-extension) | It walks along the video progress bar on YouTube and other sites. Free. In review for Firefox and Edge; until then it loads unpacked. |
 
 <img src="media/readme/divider.svg" width="100%" alt="">
 

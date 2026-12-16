@@ -3,7 +3,7 @@
   "name": "com.get-hatchling/hatchling",
   "title": "Hatchling",
   "description": "Make and embed 3D brand mascots from your coding agent. Needs a Hatchling Lifetime licence.",
-  "version": "0.4.1",
+  "version": "0.6.3",
   "websiteUrl": "https://get-hatchling.com/docs#mcp",
   "remotes": [
     {
@@ -15,7 +15,7 @@
     {
       "registryType": "npm",
       "identifier": "get-hatchling",
-      "version": "0.4.1",
+      "version": "0.6.3",
       "runtimeHint": "npx",
       "runtimeArguments": [{ "type": "positional", "value": "-y" }],
       "packageArguments": [{ "type": "positional", "value": "mcp" }],
