@@ -1,6 +1,6 @@
 # Connect Hatchling to your client
 
-Hatchling has two ways in. Both give the same five tools (`analyze_site`, `suggest_mascots`, `save_mascot`, `get_embed_snippet`, `estimate_cost`) and both need a Hatchling Lifetime licence. AI generation also spends credits. Pricing: https://get-hatchling.com/pricing
+Hatchling has two ways in. Both give the same 11 tools (`analyze_site`, `suggest_mascots`, `save_mascot`, `list_mascots`, `get_mascot`, `update_mascot`, `get_embed_snippet`, `get_readme_image`, `list_chat_channels`, `announce`, `estimate_cost`) and both need a Hatchling Lifetime licence. AI generation also spends credits. Pricing: https://get-hatchling.com/pricing
 
 | | Hosted server | Local server (npm) |
 |---|---|---|
