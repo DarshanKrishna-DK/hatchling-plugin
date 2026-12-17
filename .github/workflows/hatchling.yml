@@ -1,0 +1,20 @@
+name: Hatchling
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, ready_for_review, closed]
+  workflow_run:
+    workflows: ["Demo tests"]
+    types: [completed]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  react:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: DarshanKrishna-DK/hatchling-plugin/action@main
+        with:
+          mascot-id: 09496306-2727-4c22-b4fe-a5ba06bf7510

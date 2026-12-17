@@ -1,0 +1,21 @@
+# Demo only: a stand-in test job so the Hatchling reaction can show "Checks passed".
+# This branch is a demo of the pull request reaction; do not merge.
+name: Demo tests
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 45 && echo "All demo checks passed"
+      - uses: DarshanKrishna-DK/hatchling-plugin/action@main
+        if: always()
+        with:
+          mascot-id: 09496306-2727-4c22-b4fe-a5ba06bf7510
+          status: ${{ job.status }}
