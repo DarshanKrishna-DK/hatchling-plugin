@@ -1,6 +1,6 @@
 {
   "name": "hatchling",
-  "description": "The Hatchling plugin for Claude Code: animated brand mascot components added to your site by your agent.",
+  "description": "The Hatchling plugin for Claude Code: create and manage personalized animated 3D mascots, embed them on websites and send team notifications.",
   "owner": {
     "name": "Hatchling",
     "url": "https://get-hatchling.com"
@@ -9,7 +9,7 @@
     {
       "name": "hatchling",
       "source": "./plugin",
-      "description": "Add an animated 3D brand mascot web component to your website and wire its states to your UI, through the Hatchling MCP server. Brand scans and recipe suggestions are written by Google's Gemini models (Anthropic's Claude as backup); Hatchling's own code draws the mascot. Needs a Hatchling Lifetime licence."
+      "description": "Create, edit and save personal or brand 3D mascots, add them to websites and send team notifications through the Hatchling MCP server. Website scans and recipe suggestions are written by Google's Gemini models (Anthropic's Claude as backup); Hatchling's own code draws the mascot. Needs a Hatchling Lifetime licence."
     }
   ]
 }

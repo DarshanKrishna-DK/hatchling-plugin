@@ -1,4 +1,4 @@
-<p align="center"><img src="media/readme/header.svg" width="100%" alt="Hatchling: a mascot that hatches from your brand. An egg wobbles, cracks and a new shape character peeks out each time."></p>
+<p align="center"><img src="media/readme/header.svg" width="100%" alt="Hatchling: hatch your own mascot and take it everywhere. An egg wobbles, cracks and a new shape character peeks out each time."></p>
 
 <p align="center">
   <img alt="10 mascot shapes" src="https://img.shields.io/badge/mascot_shapes-10-ff5a3c?style=for-the-badge&labelColor=161615">
@@ -17,7 +17,7 @@
   <a href="https://get-hatchling.com/docs#mcp"><b>MCP docs</b></a>
 </p>
 
-**Hatch your own mascot. Take it everywhere.** [Hatchling](https://get-hatchling.com) is an AI 3D mascot maker. Describe a character, or paste your website and Hatchling reads its name, colours and tone, then designs mascot concepts that fit your brand. This plugin connects your AI agent to it, so you can ask for "three mascots for mysite.com" and get one saved to your account and added to your app with the live embed code.
+**Hatch your own mascot. Take it everywhere.** [Hatchling](https://get-hatchling.com) is an AI 3D mascot maker for individuals and brands. Describe a character for yourself or enter a website to create a mascot inspired by its identity. Customize it for your desktop, website, team chat or AI tools. The plugin connects your AI agent to Hatchling so you can create, edit and save characters, get embed code and send team announcements from your assistant.
 
 > [!IMPORTANT]
 > **Every tool needs a Hatchling Lifetime licence.** The plugin installs without one, but every tool answers that you are not signed in, or that Lifetime is required, until you sign in with a Lifetime account. Lifetime is one payment: $3 for the first 50 licences, then $9. AI generation also spends credits: Lifetime adds 50, and credit packs start at $3. The Free plan exists for trying Hatchling on the website, but it does not include the MCP server. [get-hatchling.com/pricing](https://get-hatchling.com/pricing)
